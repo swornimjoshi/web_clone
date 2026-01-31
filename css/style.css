@@ -1,0 +1,41 @@
+.hero {
+padding: 90px 0;
+background: #f8f9fa;
+}
+
+.category {
+padding: 20px;
+transition: 0.3s;
+border-radius: 10px;
+}
+
+.category img {
+width: 70px;
+margin-bottom: 10px;
+}
+
+.category:hover {
+background: #e9f7ef;
+transform: scale(1.05);
+}
+
+.product-card {
+transition: 0.3s;
+}
+
+.product-card:hover {
+transform: translateY(-6px);
+box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.footer {
+background: #198754;
+padding: 20px;
+margin-top: 50px;
+}
+
+.cart-count {
+position: absolute;
+top: -8px;
+right: -10px;
+}
